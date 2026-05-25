@@ -1,0 +1,25 @@
+{
+  "name": "ir-readiness-score",
+  "version": "1.0.0",
+  "description": "Score incident response preparedness across NIST SP 800-61 phases with gap analysis and MTTC estimation",
+  "homepage": "https://vcso.ai/learn/incident-response-plan-template/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vCSO-ai/ir-readiness-score"
+  },
+  "author": "vCSO.ai <contact@vcso.ai>",
+  "license": "MIT",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "incident-response",
+    "cybersecurity",
+    "nist",
+    "readiness",
+    "ir-plan",
+    "tabletop-exercise",
+    "mttc"
+  ]
+}
